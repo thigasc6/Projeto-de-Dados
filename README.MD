@@ -4,7 +4,7 @@ Solução analítica interativa desenvolvida para o **Projeto Integrador Extensi
 
 O projeto foi construído a partir de uma necessidade real de negócio no contexto de auditoria fiscal e controle de qualidade no varejo, transformando dados operacionais em indicadores estratégicos para apoio à tomada de decisão.
 
-## 🎯 Objetivo
+## Objetivo
 Desenvolver uma aplicação analítica open source capaz de monitorar a performance de qualidade, identificar divergências tributárias (como ICMS e PIS/COFINS), ranquear clientes por impacto financeiro e conduzir a gestão por meio de uma narrativa clara orientada por dados (**Data Storytelling**).
 
 ## Conceitos e Boas Práticas Aplicadas
